@@ -1,13 +1,12 @@
 media:
-  input: images/journals     # Where uploaded PDFs or images will be saved
+  input: images/journals
   output: /images/journals
 
-collections:
+content:
   - name: journals
     label: Journals & Articles
-    folder: data/journals    # Where the text metadata will be saved
-    type: content
-    extension: json          # Saves data as easy-to-read JSON files
+    type: collection
+    path: data/journals
     format: json
     fields:
       - { name: title, label: Article Title, type: string }
