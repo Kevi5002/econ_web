@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/data/journals`;
 
   const showEmpty = () => {
-    container.replaceChildren(el('p', 'journal-empty', 'No articles have been published yet — check back soon.'));
+    container.replaceChildren(el('p', 'journal-empty', 'No articles yet. Check back soon!'));
   };
 
   fetch(apiUrl, { headers: { Accept: 'application/vnd.github+json' } })
