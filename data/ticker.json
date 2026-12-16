@@ -7,10 +7,10 @@
     "value": 4.3,
     "year": 2026
   },
-  "updated": "2026-12-11T04:59:44Z",
+  "updated": "2026-12-16T20:37:08Z",
   "fed_funds": {
-    "value": 4.0,
-    "last_updated": "09-17-2026"
+    "value": 4.25,
+    "last_updated": "12-10-2026"
   },
   "cpi": {
     "value": 3.7,
